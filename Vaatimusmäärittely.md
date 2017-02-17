@@ -40,7 +40,7 @@
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-
+![Stakeholder map](https://github.com/Kylisville/Repository-of-Kylis/blob/master/mindmap.PNG)
 
 ## Asiakaspolku (Customer Journey)
 
