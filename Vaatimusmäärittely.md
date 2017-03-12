@@ -21,7 +21,7 @@
 
 
 ### Palvelukuvaus
-
+Tarkoituksena on siirtyä sähköiseen opinnäytteen arviointiin vanhan paperisen mallin sijaan.
 
 ### Vaatimusmäärittelytyön tilaaja
 
