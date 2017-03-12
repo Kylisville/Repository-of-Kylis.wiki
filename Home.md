@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-# XXXX-palvelun vaatimusmäärittely
+# Sähköisen opinnäytetyösovelluksen vaatimusmäärittely
 
 
 ![cat](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Kissaa.jpg)
