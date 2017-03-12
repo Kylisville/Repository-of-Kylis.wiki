@@ -25,11 +25,12 @@ Tarkoituksena on siirtyä sähköiseen opinnäytteen arviointiin vanhan paperise
 
 ### Vaatimusmäärittelytyön tilaaja
 
+Työn tilaajana on kyberturvallisuuden koulutusvastaava Karo Saharinen.
 
 
 ### Vaatimusmäärittelyn toimittaja
 
-
+Vaatimusmäärittelyn tekee Ville Kylämies. Opiskelijanumero H9109.
 
 ## Asiakastarina
 
