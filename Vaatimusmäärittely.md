@@ -36,7 +36,7 @@ Vaatimusmäärittelyn tekee Ville Kylämies. Opiskelijanumero H9109.
    "Insert name here" on mielestään saanut opinnäytetyönsä valmiiksi. Seuraava vaihe on lähettää 
    tuotos arvioitavaksi arviointisovellukseen. Työ ei luonnollisesti kelpaa heti palautettavaksi 
    vaan korjauksia on suoritettava. Tehtyään tarvittavat korjaukset "Insert name here" yrittää uudelleen
-   ja yllätyksekseen hänen työnsä hyväksytään.
+   ja lopulta hänen opinnäytetyönsä hyväksytään.
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
