@@ -47,7 +47,7 @@ Vaatimusmäärittelyn tekee Ville Kylämies. Opiskelijanumero H9109.
 
 ## Asiakaspolku (Customer Journey)
 
-
+Opiskelija käyttää uutta opinnäytetyön arviointisovellusta työnsä palauttamiseen. Arvioijalle tulee ilmoitus, kun työ on lähetetty eteenpäin ja se on saapunut perille. Arvioija tarkistaa tehdyn työn ja antaa palautteen / korjausvaatimukset ja ilmoittaa siitä opiskelijalle. Tämä toimenpide toistuu, kunnes arvioija on tyytyväinen lopputulokseen.
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
