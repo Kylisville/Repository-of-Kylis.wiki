@@ -55,7 +55,7 @@ Opiskelija käyttää uutta opinnäytetyön arviointisovellusta työnsä palautt
 
 
 
-| Id |                Vaatimuksen kuvaus              |
+| Id |Vaatimuksen kuvaus| Mikä osa-alue | Kuka vastaa |
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
