@@ -70,7 +70,7 @@ Opiskelija käyttää uutta opinnäytetyön arviointisovellusta työnsä palautt
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-Ensimmäinen esimerkkitapaus, arviointiprosessin kulku pähkinänkuoressa
+Ensimmäinen esimerkkitapaus, arviointiprosessin kulku
 ![Arviointiprosessi](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Arviointiprosessi.PNG)
 
 
