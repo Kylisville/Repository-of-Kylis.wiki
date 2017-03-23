@@ -14,6 +14,6 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
 
 # Opiskelija Heikki "Rooie" Litmanen
 
-![Rooie](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Rooie.jpg {width=100px height=100px})
+![Rooie](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Rooie.jpg {width=100px height=100px}))
 * 25 - vuotias fysioterapiaopiskelija
 * Intohimoinen ihmisen fyysisen toiminnan edistäjä.
