@@ -20,3 +20,5 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
   Sisukkuus ja kunnianhimo näkyvät väistämättä hänen olemuksessaan.
 * Arvot / Luonteenpiirteet: Maskuliininen, ahkera
 
+# Lehtori Mauri Piilokipu
+
