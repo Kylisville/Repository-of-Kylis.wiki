@@ -72,8 +72,8 @@ Opiskelija käyttää uutta opinnäytetyön arviointisovellusta työnsä palautt
 
 Ensimmäinen esimerkkitapaus, arviointiprosessin kulku
 ![Arviointiprosessi](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Arviointiprosessi.PNG)
-
 * [Tarkempi kuvaus käyttötapauksesta](https://github.com/Kylisville/Repository-of-Kylis/wiki/K%C3%A4ytt%C3%B6tapaus-esimerkki-1:-Arviointiprosessin-kulku)
+
 ![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/UseCase%20-%20Imgur.png)
 
 | Käyttötapaus | Linkki | Muuta |
