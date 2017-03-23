@@ -6,3 +6,7 @@
 uupuu.
 * Luonteenpiirteet: Laiska(?), Street Smart
  
+## Ryhmä / Segmentti
+
+Rikulta löytyy monesti vastaväite lähes jokaiseen mielipiteeseen. Tapaus opinnäytetyön arviointi: Ei ymmärrä miksi
+paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä sovellusta. Rupeaa antamaan parannusehdotuksia välittömästi.
