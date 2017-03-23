@@ -3,13 +3,13 @@
 ![Rikhard](https://github.com/Kylisville/Repository-of-Kylis/blob/master/batsbak.jpg)
 * 26 - vuotias TTV-insinööriopiskelija
 * Riku on kuin onkin saanut opintonsa lähes valmiiksi laiskasta olemuksesta huolimatta. Vain opinnäytetyön tekeminen
-uupuu.
-* Luonteenpiirteet: Laiska(?), Street Smart
- 
-## Ryhmä / Segmentti
-
-Rikulta löytyy monesti vastaväite lähes jokaiseen mielipiteeseen. Tapaus opinnäytetyön arviointi: Ei ymmärrä miksi
+uupuu. Rikulta löytyy monesti vastaväite lähes jokaiseen mielipiteeseen. Tapaus opinnäytetyön arviointi: Ei ymmärrä miksi
 paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä sovellusta. Rupeaa antamaan parannusehdotuksia välittömästi.
+* Arvot / Luonteenpiirteet: Laiska(?), Street Smart, Toimeentulo
+ 
+
+
+
 
 
 # Opiskelija Heikki "Rooie" Litmanen
@@ -20,4 +20,3 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
   Sisukkuus ja kunnianhimo näkyvät väistämättä hänen olemuksessaan.
 * Arvot / Luonteenpiirteet: Maskuliininen, ahkera
 
-## Ryhmä / Segmentti
