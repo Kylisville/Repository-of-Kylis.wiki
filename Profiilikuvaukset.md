@@ -22,3 +22,8 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
 
 # Lehtori Mauri Piilokipu
 
+![The Lehtori](https://github.com/Kylisville/Repository-of-Kylis/blob/master/mauri.jpg)
+* 65 - vuotias elektroniikan ja ohjelmistotekniikan lehtori.
+* Ulkoisesta olemuksestaan poiketen Mauri saattaa olla hyvinkin kivulias henkilö, jos työt eivät luista halutulla tavalla.
+  Mauri harrastaa vuorikiipeilyä ja lukkopainia yhdessä vaimonsa Estherin kanssa.
+* Arvot / Luonteenpiirteet: Ryhdikäs, suoraselkäinen, auktoriteettinen
