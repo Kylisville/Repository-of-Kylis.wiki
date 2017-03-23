@@ -18,7 +18,8 @@
 * [Lähteet]()
 
 ## Johdatus
-
+Opinnäytetyön arviointi paperilla ja kynällä on vanhanaikaista, josta halutaan siirtyä uudempaan ja
+sähköiseen toteutukseen. 
 
 ### Palvelukuvaus
 Tarkoituksena on siirtyä sähköiseen opinnäytteen arviointiin vanhan paperisen mallin sijaan.
