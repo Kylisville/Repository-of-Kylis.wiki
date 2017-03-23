@@ -1,4 +1,8 @@
 # Opiskelija Riku
 
 ![Rikhard](https://github.com/Kylisville/Repository-of-Kylis/blob/master/batsbak.jpg)
-* asd
+* 26 - vuotias TTV-insinööriopiskelija
+* Riku on kuin onkin saanut opintonsa lähes valmiiksi laiskasta olemuksesta huolimatta. Vain opinnäytetyön tekeminen
+uupuu.
+* Luonteenpiirteet: Laiska(?), Street Smart
+ 
