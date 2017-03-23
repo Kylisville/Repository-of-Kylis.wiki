@@ -22,6 +22,8 @@
 
 ### Palvelukuvaus
 Tarkoituksena on siirtyä sähköiseen opinnäytteen arviointiin vanhan paperisen mallin sijaan.
+Lopputuloksena halutaan helppokäyttöinen sovellus, jonka avulla kaikki arvioijat voivat tarkastella opinnäytetyötä ja
+tehdä siihen omia merkintöjä ja parannusehdotuksia.
 
 ### Vaatimusmäärittelytyön tilaaja
 
