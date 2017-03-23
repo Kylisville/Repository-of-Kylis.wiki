@@ -16,4 +16,5 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
 
 ![Rooie](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Rooie.jpg)
 * 25 - vuotias fysioterapiaopiskelija
-* Intohimoinen ihmisen fyysisen toiminnan edistäjä.
+* Intohimoinen ihmisen fyysisen toiminnan edistäjä. Aina valmiina käärimään hihansa tiukan paikan tullen.
+  Sisukkuus ja kunnianhimo näkyvät väistämättä hänen olemuksessaan.
