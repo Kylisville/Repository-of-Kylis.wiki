@@ -18,3 +18,6 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
 * 25 - vuotias fysioterapiaopiskelija
 * Intohimoinen ihmisen fyysisen toiminnan edistäjä. Aina valmiina käärimään hihansa tiukan paikan tullen.
   Sisukkuus ja kunnianhimo näkyvät väistämättä hänen olemuksessaan.
+* Arvot / Luonteenpiirteet: Maskuliininen, ahkera
+
+## Ryhmä / Segmentti
