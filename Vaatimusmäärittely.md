@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#Asiakastarina)
+* [Asiakastarina](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely##Asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
