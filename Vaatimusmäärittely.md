@@ -77,9 +77,17 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 | ID |                  Vaatimuksen kuvaus                |        
 | -- |:-------------------------------------------:       |
-|KISSAKISSAKISSA|KISSAKISSAKISSA       |
-|KISSAKISSAKISSA|KISSAKISSAKISSA       |
-|KISSAKISSAKISSA|KISSAKISSAKISSA       |
+|TV01|KISSAKISSAKISSA       |
+|TV01|KISSAKISSAKISSA       |
+|TV01|KISSAKISSAKISSA       |
+|TV01|KISSAKISSAKISSA       |
+|TV01|KISSAKISSAKISSA       |
+|TV01|KISSAKISSAKISSA       |
+|TV01|KISSAKISSAKISSA       |
+|TV01|KISSAKISSAKISSA       |
+|TV01|KISSAKISSAKISSA       |
+|TV01|KISSAKISSAKISSA       |
+
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
