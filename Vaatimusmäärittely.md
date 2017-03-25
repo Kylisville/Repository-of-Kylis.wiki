@@ -82,11 +82,11 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 |TV03|Dokumentin pitää olla luettavissa palvelussa lataamatta sitä työasemalle    |
 |TV04|Palvelun pitää ilmoittaa, kun dokumenttiin on reagoitu/vastattu      |
 |TV05|Palvelun on toimittava erilaisilla selaimilla     |
-|TV06|KISSAKISSAKISSA       |
-|TV07|KISSAKISSAKISSA       |
-|TV08|KISSAKISSAKISSA       |
-|TV09|KISSAKISSAKISSA       |
-|TV10|KISSAKISSAKISSA       |
+|TV06|Palvelua pitää olla mahdollista käyttää vähintään Ruotsin, Suomen ja Englannin kielellä|
+|TV07|Opiskelijan pitää pystyä muuttamaan vertaisarvioijan tietoja odottamattoman tapahtuman vuoksi    |
+|TV08|Arvioijien tietojen täytyy olla muutettavissa koulutusvastaavan toimesta     |
+|TV09|Palveluun täytyy pystyä lähettämään kooltaan isompia dokumentteja|
+|TV10|Palvelun pitää ilmoittaa, jos kuittausta ei tietyn ajan jälkeen tule|
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
