@@ -106,7 +106,7 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 | -- |:-------------------------------------------:       |
 |REL01|Pystyttävä suoriutumaan sulavasti useamman käyttäjän yhtäaikaisesta käytöstä|
 |REL02|Palvelun on toimittava moitteettomasti kellon ympäri|
-
+|REL03|Tiedostojen varmuuskopiointi suoritettava vähintään päivittäin|
 
 ### Tietoturva?
 
@@ -116,6 +116,7 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 | -- |:-------------------------------------------:       |
 |SEC01|Yhteyden on oltava salattu|
 |SEC02|Dokumentit tarkastettava haittaohjelmien varalta|
+|SEC03|Käytettävä kaksivaiheista todennusta|
 
 ### Käytettävyys
 
