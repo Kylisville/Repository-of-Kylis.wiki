@@ -78,7 +78,7 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 | ID |                  Vaatimuksen kuvaus                |        
 | -- |:-------------------------------------------:       |
 |TV01|Palveluun pitää kirjautua JAMK:in käyttäjätunnuksilla      |
-|TV02|KISSAKISSAKISSA       |
+|TV02|Arviointi pitää pystä tallentamaan ja mahdollista jatkaa siitä mihin jäätiin     |
 |TV03|KISSAKISSAKISSA       |
 |TV04|KISSAKISSAKISSA       |
 |TV05|KISSAKISSAKISSA       |
