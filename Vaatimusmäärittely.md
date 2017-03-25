@@ -95,13 +95,10 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 ### Suorituskyky? (Performance)
 
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
+| ID |                  Vaatimuksen kuvaus                |        
+| -- |:-------------------------------------------:       |
+| PERF01|Ruuhkanhallinnan on toimittava|
+| PERF02|Palvelun on toimittava sulavasti kellon ympäri|
 ### Luotettavuus?
 
 
