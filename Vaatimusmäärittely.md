@@ -53,21 +53,6 @@ Vaatimusmäärittelyn tekee Ville Kylämies. Opiskelijanumero H9109.
 Opiskelija käyttää uutta opinnäytetyön arviointisovellusta työnsä palauttamiseen. Arvioijalle tulee ilmoitus, kun työ on lähetetty eteenpäin ja se on saapunut perille. Arvioija tarkistaa tehdyn työn ja antaa palautteen / korjausvaatimukset ja ilmoittaa siitä opiskelijalle. Tämä toimenpide toistuu, kunnes arvioija on tyytyväinen lopputulokseen.
 ![Customer journey](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Customerjourney.PNG)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-
-| Id |Vaatimuksen kuvaus| Mikä osa-alue | Kuka vastaa |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 Ensimmäinen esimerkkitapaus, arviointiprosessin kulku
