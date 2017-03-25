@@ -121,14 +121,9 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
+| ID |                  Vaatimuksen kuvaus                |        
+| -- |:-------------------------------------------:       |
+| USE01| Käyttöliittymän on oltava suoraviivainen ja selkeä, sekä helppokäyttöinen |
 
 ## Palvelu MockUp-prototyyppi
 
