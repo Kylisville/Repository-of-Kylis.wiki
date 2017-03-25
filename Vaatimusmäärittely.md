@@ -97,16 +97,15 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 | ID |                  Vaatimuksen kuvaus                |        
 | -- |:-------------------------------------------:       |
-| PERF01|Ruuhkanhallinnan on toimittava|
-| PERF02|Palvelun on toimittava sulavasti kellon ympäri|
+| PERF01|Palvelun on toimittava vanhemmilla ja hitaammillakin laitteilla (=kevyt käyttöliittymä)|
+| PERF02|Palvelun pitää toimia ilman suurempia viiveitä|
 ### Luotettavuus?
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| ID |                  Vaatimuksen kuvaus                |        
+| -- |:-------------------------------------------:       |
+|REL01|Pystyttävä suoriutumaan sulavasti useamman käyttäjän yhtäaikaisesta käytöstä|
+|REL02|Palvelun on toimittava moitteettomasti kellon ympäri|
 
 
 ### Tietoturva?
