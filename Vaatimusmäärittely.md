@@ -74,7 +74,7 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 
 
-| Id |:-: | Vaatimuksen kuvaus |
+| Id |:-: | Vaatimuksen kuvaus | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 |:-:|:-:|:-:|:-:|
 | REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
