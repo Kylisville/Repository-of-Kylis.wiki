@@ -1,6 +1,6 @@
 # Tunnusten luonti
 
-![Arviointiprosessi](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Arviointiprosessi.PNG)
+![Arviointiprosessi](https://github.com/Kylisville/Repository-of-Kylis/blob/master/kirjautuminen.PNG)
 
 Opiskelija kirjautuu järjestelmään käyttäen JAMK:in käyttäjätunnuksia (opiskelijanro ja salasana).
 
