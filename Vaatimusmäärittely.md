@@ -55,9 +55,9 @@ Opiskelija käyttää uutta opinnäytetyön arviointisovellusta työnsä palautt
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-Ensimmäinen esimerkkitapaus, arviointiprosessin kulku
-![Arviointiprosessi](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Arviointiprosessi.PNG)
-* [Tarkempi kuvaus käyttötapauksesta](https://github.com/Kylisville/Repository-of-Kylis/blob/master/kirjautuminen.PNG)
+Ensimmäinen esimerkkitapaus, tunnusten luonti
+![Tunnusten luonti](https://github.com/Kylisville/Repository-of-Kylis/blob/master/kirjautuminen.PNG)
+* [Tarkempi kuvaus käyttötapauksesta])
 
 ![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/UseCase%20-%20Imgur.png)
 
