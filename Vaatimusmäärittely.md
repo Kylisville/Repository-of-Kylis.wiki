@@ -113,14 +113,10 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| ID |                  Vaatimuksen kuvaus                |        
+| -- |:-------------------------------------------:       |
+|SEC01|Yhteyden on oltava salattu|
+|SEC02|Dokumentit tarkastettava haittaohjelmien varalta|
 
 ### Käytettävyys
 
