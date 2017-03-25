@@ -57,7 +57,7 @@ Opiskelija käyttää uutta opinnäytetyön arviointisovellusta työnsä palautt
 
 Ensimmäinen esimerkkitapaus, tunnusten luonti
 ![Tunnusten luonti](https://github.com/Kylisville/Repository-of-Kylis/blob/master/kirjautuminen.PNG)
-* [Tarkempi kuvaus käyttötapauksesta])
+* [Tarkempi kuvaus käyttötapauksesta](https://github.com/Kylisville/Repository-of-Kylis/wiki/K%C3%A4ytt%C3%B6tapaus-esimerkki-1:-Tunnusten-luonti)
 
 ![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/UseCase%20-%20Imgur.png)
 
