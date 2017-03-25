@@ -42,7 +42,7 @@ Vaatimusmäärittelyn tekee Ville Kylämies. Opiskelijanumero H9109.
    ja lopulta hänen opinnäytetyönsä hyväksytään.
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-
+[Profiilikuvaukset](https://github.com/Kylisville/Repository-of-Kylis/wiki/Profiilikuvaukset)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
