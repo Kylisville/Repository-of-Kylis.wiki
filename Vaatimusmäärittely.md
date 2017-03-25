@@ -77,16 +77,16 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 | ID |                  Vaatimuksen kuvaus                |        
 | -- |:-------------------------------------------:       |
-|TV01|KISSAKISSAKISSA       |
-|TV01|KISSAKISSAKISSA       |
-|TV01|KISSAKISSAKISSA       |
-|TV01|KISSAKISSAKISSA       |
-|TV01|KISSAKISSAKISSA       |
-|TV01|KISSAKISSAKISSA       |
-|TV01|KISSAKISSAKISSA       |
-|TV01|KISSAKISSAKISSA       |
-|TV01|KISSAKISSAKISSA       |
-|TV01|KISSAKISSAKISSA       |
+|TV01|Palveluun pitää kirjautua JAMK:in käyttäjätunnuksilla      |
+|TV02|KISSAKISSAKISSA       |
+|TV03|KISSAKISSAKISSA       |
+|TV04|KISSAKISSAKISSA       |
+|TV05|KISSAKISSAKISSA       |
+|TV06|KISSAKISSAKISSA       |
+|TV07|KISSAKISSAKISSA       |
+|TV08|KISSAKISSAKISSA       |
+|TV09|KISSAKISSAKISSA       |
+|TV10|KISSAKISSAKISSA       |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
