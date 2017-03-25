@@ -76,7 +76,7 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 
 | ID |                  Vaatimuksen kuvaus                |        
-| ------------- |:-------------:       |
+| -- |:-------------------------------------------:       |
 |KISSAKISSAKISSA|KISSAKISSAKISSA       |
 |KISSAKISSAKISSA|KISSAKISSAKISSA       |
 |KISSAKISSAKISSA|KISSAKISSAKISSA       |
