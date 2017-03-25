@@ -79,8 +79,8 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 | -- |:-------------------------------------------:       |
 |TV01|Palveluun pitää kirjautua JAMK:in käyttäjätunnuksilla      |
 |TV02|Arviointi pitää pystä tallentamaan ja mahdollista jatkaa siitä mihin jäätiin     |
-|TV03|KISSAKISSAKISSA       |
-|TV04|KISSAKISSAKISSA       |
+|TV03|Dokumentin pitää olla luettavissa palvelussa lataamatta sitä työasemalle    |
+|TV04|Palvelun pitää ilmoittaa, kun dokumenttiin on reagoitu/vastattu      |
 |TV05|KISSAKISSAKISSA       |
 |TV06|KISSAKISSAKISSA       |
 |TV07|KISSAKISSAKISSA       |
