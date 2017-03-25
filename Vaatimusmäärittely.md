@@ -81,7 +81,7 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 |TV02|Arviointi pitää pystä tallentamaan ja mahdollista jatkaa siitä mihin jäätiin     |
 |TV03|Dokumentin pitää olla luettavissa palvelussa lataamatta sitä työasemalle    |
 |TV04|Palvelun pitää ilmoittaa, kun dokumenttiin on reagoitu/vastattu      |
-|TV05|KISSAKISSAKISSA       |
+|TV05|Palvelun on toimittava erilaisilla selaimilla     |
 |TV06|KISSAKISSAKISSA       |
 |TV07|KISSAKISSAKISSA       |
 |TV08|KISSAKISSAKISSA       |
