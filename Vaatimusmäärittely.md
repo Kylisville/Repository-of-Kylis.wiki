@@ -75,11 +75,11 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| ID            | Vaatimuksen kuvaus   |        
+| ------------- |:-------------:       |
+|KISSAKISSAKISSA|KISSAKISSAKISSA       |
+|KISSAKISSAKISSA|KISSAKISSAKISSA       |
+|KISSAKISSAKISSA|KISSAKISSAKISSA       |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
