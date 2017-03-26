@@ -38,7 +38,3 @@ Opiskelijan opinnäytetyö on vastaanotettu ja arviointi pystytään aloittamaan
 ### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
 Esimerkkitapaus saattaa toistua useita kertoja viikossa saman henkilön kohdalla. 
-
-Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
-
-Kiitokset alkuperäisen tekijöille!
