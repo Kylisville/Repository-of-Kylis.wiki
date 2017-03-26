@@ -13,7 +13,7 @@ Laatija	Ville Kylämies
 
   * 23.3.2017 / V_0.7 Opinnäytetyön arvioinnin kulku ja toimenpiteet
 
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
   * Opiskelija	Luku- ja kirjoitusoikeudet
   * Arvostelijat Luku- ja kirjoitusoikeudet
