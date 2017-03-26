@@ -59,7 +59,7 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 ![Tunnusten luonti](https://github.com/Kylisville/Repository-of-Kylis/blob/master/kirjautuminen.PNG)
 * [Use Case 1: Tunnusten luonti](https://github.com/Kylisville/Repository-of-Kylis/wiki/K%C3%A4ytt%C3%B6tapaus-esimerkki-1:-Tunnusten-luonti)
 
-![](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Arviointiprosessi2.PNG)
+![Use Case 2: Arviointiprosessi](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Arviointiprosessi2.PNG)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
