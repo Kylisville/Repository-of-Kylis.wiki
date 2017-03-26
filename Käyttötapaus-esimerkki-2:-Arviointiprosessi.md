@@ -35,6 +35,6 @@ P1. Jos dokumentin lataus ei jostain syystä onnistu. Esimerkiksi tulee aikakatk
 
 Opiskelijan opinnäytetyö on vastaanotettu ja arviointi pystytään aloittamaan
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
 Esimerkkitapaus saattaa toistua useita kertoja viikossa saman henkilön kohdalla. 
