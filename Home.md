@@ -12,8 +12,8 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * Github kylisville / Slack kylis
-* Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* Versionumero 0.8
+* [Linkki vaatimusmäärittelyyn](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 
 
 
