@@ -2,14 +2,14 @@
 
 Opiskelijan opinnäytetyön arviointiprosessin kulku.
 
-## Kuva
-
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
 
 
+![arviointiprosessi](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Arviointiprosessi2.PNG)
 
 
-###Laatija	Ville Kylämies
+
+
+Laatija	Ville Kylämies
 
   * 23.3.2017 / V_0.7 Opinnäytetyön arvioinnin kulku ja toimenpiteet
 
