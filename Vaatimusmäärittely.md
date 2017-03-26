@@ -119,7 +119,7 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 ## Palvelu MockUp-prototyyppi
 
-
+[Palvelun MockUp-Prototyyppi](https://www.fluidui.com/editor/live/preview/p_JstkXGMI2PUbHnDkAKW6l6oTxRwXntXt.1490540138164)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
