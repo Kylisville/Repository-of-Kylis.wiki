@@ -12,6 +12,9 @@ Palvelua on mahdollista käyttää Suomen kielen lisäksi Ruotsin ja Englannin k
 
 * Bob Byman ei puhu Suomea, mutta hän käyttää uutta sähköistä työkalua opinnäytetyön palauttamiseen. Hän haluaa palvelua    Englannin kielellä
 
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+ * Palvelun toiminta ei saa poiketa Suomen kielellä tehdystä toiminnasta
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
@@ -23,4 +26,4 @@ Palvelua on mahdollista käyttää Suomen kielen lisäksi Ruotsin ja Englannin k
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty/ Hylätty | 26.03.2017 |
