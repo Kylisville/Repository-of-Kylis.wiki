@@ -6,7 +6,7 @@
 
 ### Päivityshistoria
 
-* versio 1 - 26.03.20xx testitapaus luotu
+* versio 1 - 26.03.2017 testitapaus luotu
 
 ### Testitapauksen kuvaus
 
