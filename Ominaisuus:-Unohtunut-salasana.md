@@ -17,7 +17,7 @@ Jos opiskelija mahdollisesti unohtaa salasansa, palvelun ominaisuuden avulla hä
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
-| Testi  | Testin lähde  | Kuka vastaa  |
+| Testi  |
 |:-: | :-:|:-:|
 | [Testitapaus 4: Unohtuneen salasanan palautus](https://github.com/Kylisville/Repository-of-Kylis/wiki/Testitapaus-4:-Unohtuneen-salasanan-palautus)  | 
 
