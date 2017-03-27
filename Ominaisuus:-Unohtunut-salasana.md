@@ -7,12 +7,6 @@
 
 Jos opiskelija mahdollisesti unohtaa salasansa, palvelun ominaisuuden avulla hänen on mahdollista palauttaa unohdettu salasana.
 
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
-
-
-
-
-
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 ![MockUp](https://github.com/Kylisville/Repository-of-Kylis/blob/master/email.PNG)
@@ -24,15 +18,9 @@ Jos opiskelija mahdollisesti unohtaa salasansa, palvelun ominaisuuden avulla hä
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
 | [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
-| [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
-| [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-
 
 ###  Aikataulu
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Hyväksytty/ Hylätty |23.03.2017|
