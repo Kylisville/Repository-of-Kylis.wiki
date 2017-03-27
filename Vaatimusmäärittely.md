@@ -127,6 +127,9 @@ Ensimmäinen esimerkkitapaus, tunnusten luonti
 
 |                 Ominaisuus             |        
 |:-------------------------------------------:       |
+|[Ominaisuus: Kielen vaihto](https://github.com/Kylisville/Repository-of-Kylis/wiki/Ominaisuus:-Kielen-vaihto)|
+|[Ominaisuus: Kirjautuminen JAMK-tunnuksilla](https://github.com/Kylisville/Repository-of-Kylis/wiki/Ominaisuus:-Kirjautuminen-JAMK:in-tunnuksilla)|
+|[Ominaisuus: Unohtunut Salasana](https://github.com/Kylisville/Repository-of-Kylis/wiki/Ominaisuus:-Unohtunut-salasana)|
 
 
 
