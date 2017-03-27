@@ -13,7 +13,7 @@ Kirjautumiseen ja tunnuksen luontiin käytetään JAMK:in tunnuksia ja ne liitet
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![Sisäänkirjautuminen](https://www.fluidui.com/editor/live/preview/p_JstkXGMI2PUbHnDkAKW6l6oTxRwXntXt.1490540138164)
+[Sisäänkirjautuminen](https://www.fluidui.com/editor/live/preview/p_JstkXGMI2PUbHnDkAKW6l6oTxRwXntXt.1490540138164)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
