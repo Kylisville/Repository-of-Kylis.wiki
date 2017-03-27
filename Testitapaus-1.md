@@ -10,7 +10,7 @@
 
 ### Testitapauksen kuvaus
 
-Testataan ominaisuuden 1 toimivuus
+Testataan ominaisuuden 1 toimivuus, eli onnistuuko käyttäjätunnuksen luonti
 
 ### Lähde testille
 
