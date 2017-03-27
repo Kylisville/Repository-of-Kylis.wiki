@@ -27,8 +27,8 @@ Testataan ominaisuuden 1 toimivuus
 
 Askel ja odotettu tulos
 
-* 1. Käyttäjä syöttää JAMK:in käyttäjätunnuksen ja salasanan.
-* 2. Kirjautuminen sisään onnistuu.
+* Käyttäjä syöttää JAMK:in käyttäjätunnuksen ja salasanan.
+* Kirjautuminen sisään onnistuu.
  
 ### Huomioitava testin aikana
 
