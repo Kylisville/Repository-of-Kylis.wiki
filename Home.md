@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # Sähköisen opinnäytetyösovelluksen vaatimusmäärittely
 
 
-![cat](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Kissaa.jpg)
+![HEAT](https://github.com/Kylisville/Repository-of-Kylis/blob/master/can-you-feel-the-HEAT.PNG)
 
 ### Tiedot
 
