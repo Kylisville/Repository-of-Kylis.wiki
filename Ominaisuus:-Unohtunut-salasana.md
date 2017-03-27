@@ -11,13 +11,19 @@ Jos opiskelija mahdollisesti unohtaa salasansa, palvelun ominaisuuden avulla hä
 
 ![MockUp](https://github.com/Kylisville/Repository-of-Kylis/blob/master/email.PNG)
 
+### Mahdolliset käyttäjätarinat (User Storys)
 
+ *Marko unohti salasanansa, ei hätää se on helposti palautettavissa!
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
 | [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+ *Sähköpostiin saapuu linkki, jota klikkaamalla pääsee vaihtamaan salasanan uuteen.
 
 ###  Aikataulu
 
