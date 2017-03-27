@@ -24,3 +24,10 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
 * Ulkoisesta olemuksestaan poiketen Mauri saattaa olla hyvinkin kivulias henkilö, jos työt eivät luista halutulla tavalla.
   Mauri harrastaa vuorikiipeilyä ja lukkopainia yhdessä vaimonsa Estherin kanssa.
 * Arvot / Luonteenpiirteet: Ryhdikäs, suoraselkäinen, auktoriteettinen, opinnäytteen ohjaaja
+
+# Opiskelija Bob Byman
+
+* 28-vuotias insinööriopiskelija
+* Bob on kohta valmistumassa insinööriksi, jo työllistetty ohjelmistosuunnittelufirmassa. Opinnäytetyö puuttuu.
+* Arvot / Luonteenpiirteet: Mahdollinen vertaisarvioija/asiakas, kova suustaan, taitava ohjelmoija
+
