@@ -31,3 +31,10 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
 * Bob on kohta valmistumassa insinööriksi, jo työllistetty ohjelmistosuunnittelufirmassa. Opinnäytetyö puuttuu.
 * Arvot / Luonteenpiirteet: Mahdollinen vertaisarvioija/asiakas, kova suustaan, taitava ohjelmoija
 
+# KV Erkki Perämerkki
+
+* 52-vuotias
+* JAMK:n lehtori
+* Arvot / Luonteenpiirteet: koulutusvastaava, räiskyvä persoona
+
+
