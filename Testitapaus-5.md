@@ -16,7 +16,7 @@ Mitä pyritään tarkistamaan/testaamaan?
 
 Minkä pohjalta testi on suunniteltu?
 
-*PERF01, Palvelun on toimittava vanhemmilla ja hitaammillakin laitteilla (=kevyt käyttöliittymä)
+* PERF01, Palvelun on toimittava vanhemmilla ja hitaammillakin laitteilla (=kevyt käyttöliittymä)
 
 ### Alkutilanne (Pre-state): 
 
