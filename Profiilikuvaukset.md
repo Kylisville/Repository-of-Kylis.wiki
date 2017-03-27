@@ -25,7 +25,7 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
   Mauri harrastaa vuorikiipeilyä ja lukkopainia yhdessä vaimonsa Estherin kanssa.
 * Arvot / Luonteenpiirteet: Ryhdikäs, suoraselkäinen, auktoriteettinen, opinnäytteen ohjaaja
 
-# Opiskelija Douglas Byman-Mäkinen
+# Opiskelija Douglas Byman-Näkkäläjärvi
 
 * 28-vuotias insinööriopiskelija
 * Douglas on kohta valmistumassa insinööriksi, jo työllistetty ohjelmistosuunnittelufirmassa. Opinnäytetyö puuttuu.
