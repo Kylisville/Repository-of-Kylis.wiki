@@ -8,7 +8,7 @@
 * [Sidosryhmäkuva](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhmäkuva-stakeholder-map)
 * [Asiakaspolku](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleiset-käyttötapaukset-general-use-cases)
-* [Yleiset toiminnalliset vaatimukset]()
+* [Yleiset toiminnalliset vaatimukset](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
