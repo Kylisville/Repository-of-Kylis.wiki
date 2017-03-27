@@ -1,15 +1,15 @@
-# Ominaisuus Arviointi
+# Ominaisuus Unohtunut Salasana
 
 * Ominaisuuden vastuuhenkilö: Ville Kylämies
 * Status (Ehdotus)
 
 ### Kuvaus
 
-Kun opiskelija on mielestään saanut opinnäytetyönsä valmiiksi, hän lataa sen järjestelmään. Tämän jälkeen arvostelijoilla on mahdollista tarkastella tehtyä työtä ja antaa siitä palautetta.
+Jos opiskelija mahdollisesti unohtaa salasansa, palvelun ominaisuuden avulla hänen on mahdollista palauttaa unohdettu salasana.
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-[Arviointiprosessi](https://github.com/Kylisville/Repository-of-Kylis/wiki/K%C3%A4ytt%C3%B6tapaus-esimerkki-2:-Arviointiprosessi)
+
 
 
 
