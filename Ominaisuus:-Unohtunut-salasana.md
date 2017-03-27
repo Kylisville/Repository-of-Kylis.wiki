@@ -19,7 +19,7 @@ Jos opiskelija mahdollisesti unohtaa salasansa, palvelun ominaisuuden avulla hä
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
+| [Testitapaus 4: Unohtuneen salasanan palautus](https://github.com/Kylisville/Repository-of-Kylis/wiki/Testitapaus-4:-Unohtuneen-salasanan-palautus)  | 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
