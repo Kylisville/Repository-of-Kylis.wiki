@@ -25,10 +25,10 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
   Mauri harrastaa vuorikiipeilyä ja lukkopainia yhdessä vaimonsa Estherin kanssa.
 * Arvot / Luonteenpiirteet: Ryhdikäs, suoraselkäinen, auktoriteettinen, opinnäytteen ohjaaja
 
-# Opiskelija Bob Byman
+# Opiskelija Douglas Byman-Mäkinen
 
 * 28-vuotias insinööriopiskelija
-* Bob on kohta valmistumassa insinööriksi, jo työllistetty ohjelmistosuunnittelufirmassa. Opinnäytetyö puuttuu.
+* Douglas on kohta valmistumassa insinööriksi, jo työllistetty ohjelmistosuunnittelufirmassa. Opinnäytetyö puuttuu.
 * Arvot / Luonteenpiirteet: Mahdollinen vertaisarvioija/asiakas, kova suustaan, taitava ohjelmoija
 
 # KV Erkki Perämerkki
@@ -37,4 +37,9 @@ paperista versioita käytetään ja haluaa siirtyä käyttämään sähköistä 
 * JAMK:n lehtori
 * Arvot / Luonteenpiirteet: koulutusvastaava, räiskyvä persoona
 
+# Lehtori Raimo Rannanjärvi
+
+* 38-vuotias
+* JAMK:n lehtori, opettaa fysiikkaa ja tietoverkkoja. Kesäisin Aquagym-kurssien vetäjänä.
+* Arvot / Luonteenpiirteet: mahdollinen arvioija/ohjaaja
 
