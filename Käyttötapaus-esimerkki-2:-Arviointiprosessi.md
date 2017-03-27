@@ -1,10 +1,7 @@
-## Arviointiprosessi
+## Arvioinnin kulku
 
 Opiskelijan opinnäytetyön arviointiprosessin kulku.
 
-
-
-![arviointiprosessi](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Arviointiprosessi2.PNG)
 
 
 
