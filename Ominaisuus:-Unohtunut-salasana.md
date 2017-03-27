@@ -15,7 +15,7 @@ Jos opiskelija mahdollisesti unohtaa salasansa, palvelun ominaisuuden avulla hä
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-[MockUp](https://www.fluidui.com/editor/live/preview/p_JstkXGMI2PUbHnDkAKW6l6oTxRwXntXt.1490540138164)
+![MockUp](https://github.com/Kylisville/Repository-of-Kylis/blob/master/email.PNG)
 
 
 
