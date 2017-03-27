@@ -14,9 +14,9 @@ Koeistetaan dokumenttien lähettäminen palveluun
 
 ### Lähde testille
 
-Palvelun toimivuus on syytä testata ennen kuin se julkaistaan
+* REL02, Palvelun toimivuus on syytä testata ennen kuin se julkaistaan
+* TV09, Palveluun täytyy pystyä lähettämään kooltaan isompia dokumentteja
 
-* huomaa vaatimus REL02
 ### Alkutilanne (Pre-state): 
 
 * Opiskelijan tulee olla kirjautuneena sisään palveluun
