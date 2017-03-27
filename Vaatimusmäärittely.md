@@ -9,13 +9,10 @@
 * [Asiakaspolku](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleiset-käyttötapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Yleiset ei-toiminnalliset vaatimukset](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyvät-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Palvelu MockUp](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelu-mockup-prototyyppi)
+* [Tärkeimmät ominaisuudet](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#tärkeimmät-tunnistetut-ominaisuudet-features)
+* [Lähteet](https://github.com/Kylisville/Repository-of-Kylis/wiki/Vaatimusm%C3%A4%C3%A4rittely#dokumentit-standardit-ja-lähteet)
 
 ## Johdatus
 Opinnäytetyön arviointi paperilla ja kynällä on vanhanaikaista, josta halutaan siirtyä uudempaan ja
