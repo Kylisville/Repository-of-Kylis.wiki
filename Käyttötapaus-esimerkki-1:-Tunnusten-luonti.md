@@ -2,13 +2,6 @@
 
 Käyttäjätunnuksen luominen järjestelmään
 
-
-
-![Arviointiprosessi](https://github.com/Kylisville/Repository-of-Kylis/blob/master/kirjautuminen.PNG)
-
-
-
-
 Laatija Ville Kylämies
 
   * 25.3.2017 / V_1.0	
