@@ -53,6 +53,10 @@ Vaatimusmäärittelyn tekee Ville Kylämies. Opiskelijanumero H9109.
 Opiskelija käyttää uutta opinnäytetyön arviointisovellusta työnsä palauttamiseen. Arvioijalle tulee ilmoitus, kun työ on lähetetty eteenpäin ja se on saapunut perille. Arvioija tarkistaa tehdyn työn ja antaa palautteen / korjausvaatimukset ja ilmoittaa siitä opiskelijalle. Tämä toimenpide toistuu, kunnes arvioija on tyytyväinen lopputulokseen.
 ![Customer journey](https://github.com/Kylisville/Repository-of-Kylis/blob/master/Customerjourney.PNG)
 
+## Touchpoint-kuva
+ 
+   ![Touchpoint](https://github.com/Kylisville/Repository-of-Kylis/blob/master/touchpoing.PNG)
+
 ## Yleiset käyttötapaukset (General Use Cases)
 
 Ensimmäinen esimerkkitapaus, tunnusten luonti
