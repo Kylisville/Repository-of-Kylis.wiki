@@ -36,9 +36,9 @@ Työn tilaajana on kyberturvallisuuden koulutusvastaava Karo Saharinen.
 Vaatimusmäärittelyn tekee Ville Kylämies. Opiskelijanumero H9109.
 
 ## Asiakastarina
-   Opiskelija Ykä on mielestään saanut opinnäytetyönsä valmiiksi. Seuraava vaihe on lähettää 
+   Opiskelija Riku on mielestään saanut opinnäytetyönsä valmiiksi. Seuraava vaihe on lähettää 
    tuotos arvioitavaksi arviointisovellukseen. Työ ei luonnollisesti kelpaa heti palautettavaksi, 
-   vaan korjauksia on suoritettava. Tehtyään tarvittavat korjaukset Ykä yrittää uudelleen
+   vaan korjauksia on suoritettava. Tehtyään tarvittavat korjaukset Riku yrittää uudelleen
    ja lopulta hänen opinnäytetyönsä hyväksytään.
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
