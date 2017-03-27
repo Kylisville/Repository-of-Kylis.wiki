@@ -16,7 +16,7 @@ Koeistetaan dokumenttien lähettäminen palveluun
 
 Palvelun toimivuus on syytä testata ennen kuin se julkaistaan
 
-* REL02
+* huomaa vaatimus REL02
 ### Alkutilanne (Pre-state): 
 
 * Opiskelijan tulee olla kirjautuneena sisään palveluun
